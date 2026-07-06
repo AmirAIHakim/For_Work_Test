@@ -1,0 +1,60 @@
+---
+title:   
+    <img src="Images/TAC Logo.png" width="200"/><br>
+    TAC Alteryx IFRS17 Solution - Chubb Taiwan
+logo: Images/TAC Logo.png
+project: book
+format: html
+toc: true
+toc-location: right
+toc-depth: 3
+number-sections: true
+---
+
+This document is written using the visual mode. To access in VSS, use Shift + Alt + F4
+
+How to include a **Bold** or *Italic* or ***Bold-Italic*** entry
+
+Use `//CTRL + D to include a code cell`
+
+# IFRS 17 overview & workflow setup, cycle initialization
+
+# Pre-17 ETL Data processing and data quality checks
+
+# Calculation
+
+## Discounting of cash flows
+
+## Measurement calculations
+
+## Validation
+
+# Posting
+
+## Journal entries posting rule
+
+## FX
+
+## Rounding
+
+## Reversal
+
+## Output - subledger and GL
+
+# Disclosure
+
+## Regulatory reporting
+
+## Financial Statements
+
+### Para 100
+
+### Para 101
+
+### Sensi
+
+### Liquidity
+
+## Power BI
+
+# Approval process and access security
